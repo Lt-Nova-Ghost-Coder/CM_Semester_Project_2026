@@ -1,0 +1,13 @@
+pandas
+pyarrow
+scikit-learn
+joblib
+matplotlib
+spacy
+pytest
+tqdm
+torch
+transformers
+datasets
+accelerate
+evaluate
