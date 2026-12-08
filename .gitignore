@@ -1,0 +1,83 @@
+
+# =========================================================
+# Python Environment and Cache
+# =========================================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# =========================================================
+# Environment Variables and Secrets
+# =========================================================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# =========================================================
+# Clinical Data - MIMIC Privacy Protection
+# =========================================================
+/data/*
+!/data/README.md
+!/data/.gitkeep
+
+# =========================================================
+# Trained Models and Derived Artifacts
+# =========================================================
+/models/*
+!/models/README.md
+!/models/.gitkeep
+
+/corrections/
+
+*.joblib
+*.pkl
+*.pickle
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================================================
+# Research Outputs and Patient-Level Records
+# =========================================================
+/outputs/*
+!/outputs/README.md
+!/outputs/.gitkeep
+
+# =========================================================
+# Large Dataset Files and Archives
+# =========================================================
+*.csv.gz
+*.tar.gz
+*.zip
+*.7z
+
+# =========================================================
+# Logs and Temporary Files
+# =========================================================
+*.log
+*.tmp
+*.bak
+*.swp
+.coverage
+htmlcov/
+
+# =========================================================
+# IDE and Operating System Files
+# =========================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
