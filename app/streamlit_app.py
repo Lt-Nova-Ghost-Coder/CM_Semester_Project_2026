@@ -788,14 +788,21 @@ def _render_encounter() -> None:
         ("History findings", str(history_count)),
     ]
     st.markdown(
-        " ".join(
-            f'<span style="display:inline-block;margin:2px 5px 8px 0;padding:6px 10px;'
-            f'border-radius:14px;background:#eaf2f8">{html.escape(label)}: '
-            f'<b>{html.escape(value)}</b></span>'
-            for label, value in chips
-        ),
-        unsafe_allow_html=True,
-    )
+    " ".join(
+        f'<span style="display:inline-block;'
+        f'margin:2px 5px 8px 0;'
+        f'padding:6px 10px;'
+        f'border-radius:14px;'
+        f'background:#eaf2f8;'
+        f'color:#142d3d;'
+        f'font-weight:500;">'
+        f'{html.escape(label)}: '
+        f'<b>{html.escape(value)}</b>'
+        f'</span>'
+        for label, value in chips
+    ),
+    unsafe_allow_html=True,
+)
     left, right = st.columns([1.25, 0.75])
     with left:
         _chart_vitals(context)
